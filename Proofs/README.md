@@ -22,7 +22,7 @@ The mutants are `insert_1`, `insert_2`, `insert_3`, `delete_4`, `delete_5`, `uni
 `bst/ASSUMPTIONS.txt` has the `Print Assumptions` output for all 75 main theorems:
 
 - 45 are "Closed under the global context".
-- The other 30, all for the union mutants, depend only on `Base.fuel : nat`. This is `Axiom fuel : nat` from the workload itself (`../Src/Impl.v:27`), the recursion bound of `union_`. So those theorems hold for every value of `fuel`.
+- The other 30, all for the union mutants, depend only on `Base.fuel : nat`. This is `Axiom fuel : nat` from the workload itself (`../Src/Impl.v:27`), the recursion bound of `union_`. Each of those theorems carries an explicit bound as a hypothesis (`size t1 < fuel` for union_6, `2·(size t1 + size t2) < fuel` for union_7/8), so it holds for every `fuel` meeting that bound. Every union theorem also has a version that takes the fuel as an explicit argument, and those are closed.
 
 There is no `Admitted` and no `admit`.
 
