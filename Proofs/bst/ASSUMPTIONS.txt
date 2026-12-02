@@ -1,0 +1,75 @@
+RE.bst.BstUnion.P_factors: Closed under the global context
+RE.bst.insert_1.Claims.bug_soundness: Closed under the global context
+RE.bst.insert_1.Claims.bug_soundness_P: Closed under the global context
+RE.bst.insert_1.Claims.fix_soundness: Closed under the global context
+RE.bst.insert_1.Claims.fix_correctness: Closed under the global context
+RE.bst.insert_1.Claims.fix_correctness_P: Closed under the global context
+RE.bst.insert_1.Claims.footprint_sound: Closed under the global context
+RE.bst.insert_1.Claims.footprint_exact: Closed under the global context
+RE.bst.insert_2.Claims.bug_soundness: Closed under the global context
+RE.bst.insert_2.Claims.bug_soundness_P: Closed under the global context
+RE.bst.insert_2.Claims.fix_soundness: Closed under the global context
+RE.bst.insert_2.Claims.fix_correctness: Closed under the global context
+RE.bst.insert_2.Claims.fix_correctness_P: Closed under the global context
+RE.bst.insert_2.Claims.footprint_sound: Closed under the global context
+RE.bst.insert_2.Claims.footprint_exact: Closed under the global context
+RE.bst.insert_3.Claims.bug_soundness: Closed under the global context
+RE.bst.insert_3.Claims.bug_soundness_P: Closed under the global context
+RE.bst.insert_3.Claims.fix_soundness: Closed under the global context
+RE.bst.insert_3.Claims.fix_correctness: Closed under the global context
+RE.bst.insert_3.Claims.fix_correctness_P: Closed under the global context
+RE.bst.insert_3.Claims.footprint_sound: Closed under the global context
+RE.bst.insert_3.Claims.footprint_exact: Closed under the global context
+RE.bst.delete_4.Claims.bug_soundness: Closed under the global context
+RE.bst.delete_4.Claims.bug_soundness_P: Closed under the global context
+RE.bst.delete_4.Claims.fix_soundness: Closed under the global context
+RE.bst.delete_4.Claims.fix_correctness: Closed under the global context
+RE.bst.delete_4.Claims.fix_correctness_P: Closed under the global context
+RE.bst.delete_4.Claims.footprint_sound: Closed under the global context
+RE.bst.delete_4.Claims.footprint_exact: Closed under the global context
+RE.bst.delete_5.Claims.bug_soundness: Closed under the global context
+RE.bst.delete_5.Claims.bug_soundness_P: Closed under the global context
+RE.bst.delete_5.Claims.fix_soundness: Closed under the global context
+RE.bst.delete_5.Claims.fix_correctness: Closed under the global context
+RE.bst.delete_5.Claims.fix_correctness_P: Closed under the global context
+RE.bst.delete_5.Claims.footprint_sound: Closed under the global context
+RE.bst.delete_5.Claims.footprint_exact: Closed under the global context
+RE.bst.union_6.Claims.bug_soundness: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.bug_soundness_f: Closed under the global context
+RE.bst.union_6.Claims.bug_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.refined_fix_soundness: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.refined_fix_soundness_f: Closed under the global context
+RE.bst.union_6.Claims.fix_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.fix_correctness: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.fix_correctness_P: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.footprint_iff: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.footprint_sound: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.footprint_exact: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.member_changes: Axioms: Base.fuel : nat
+RE.bst.union_6.Claims.collateral: Closed under the global context
+RE.bst.union_7.Claims.bug_soundness: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.bug_soundness_f: Closed under the global context
+RE.bst.union_7.Claims.bug_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.refined_fix_soundness: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.refined_fix_soundness_f: Closed under the global context
+RE.bst.union_7.Claims.fix_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.fix_correctness: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.fix_correctness_P: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.footprint_iff: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.footprint_sound: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.footprint_exact: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.member_changes: Axioms: Base.fuel : nat
+RE.bst.union_7.Claims.collateral: Closed under the global context
+RE.bst.union_8.Claims.bug_soundness: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.bug_soundness_f: Closed under the global context
+RE.bst.union_8.Claims.bug_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.refined_fix_soundness: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.refined_fix_soundness_f: Closed under the global context
+RE.bst.union_8.Claims.fix_soundness_P: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.fix_correctness: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.fix_correctness_P: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.footprint_iff: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.footprint_sound: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.footprint_exact: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.member_changes: Axioms: Base.fuel : nat
+RE.bst.union_8.Claims.collateral: Closed under the global context
