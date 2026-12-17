@@ -193,42 +193,46 @@ Fixpoint tree_eqb (t: Tree) (t': Tree) : bool :=
 
 
 Notation "A =|= B" := (tree_eqb A B) (at level 100, right associativity).
+
+(* Equality of contents (`toList t1 == toList t2`), the original's `=~=`:
+   the same bindings, whatever the shape of the tree. *)
+Notation "A =~= B" := ((toList A = toList B)?) (at level 100, right associativity).
 (* -- Metamorphic properties. *)
 
 Definition prop_InsertInsert (t: Tree) (k: nat) (k': nat) (v: nat) (v': nat) :=
   isBST t
-    -=> (insert k v (insert k' v' t) =|= if k =? k' then insert k v t else insert k' v' (insert k v t)).
+    -=> (insert k v (insert k' v' t) =~= if k =? k' then insert k v t else insert k' v' (insert k v t)).
 
 Definition prop_InsertDelete (t: Tree) (k: nat) (k': nat) (v: nat) :=
   isBST t
-    -=> (insert k v (delete k' t) =|= if k =? k' then insert k v t else delete k' (insert k v t)).
+    -=> (insert k v (delete k' t) =~= if k =? k' then insert k v t else delete k' (insert k v t)).
 
 Definition prop_InsertUnion (t: Tree) (t': Tree) (k: nat) (v: nat) :=
   (isBST t && isBST t')
-    -=> (insert k v (union t t') =|= union (insert k v t) t').
+    -=> (insert k v (union t t') =~= union (insert k v t) t').
 
 Definition prop_DeleteInsert (t: Tree) (k: nat) (k': nat) (v': nat) :=
   isBST t
     -=>
-  (delete k (insert k' v' t) =|= if k =? k' then delete k t else insert k' v' (delete k t)).
+  (delete k (insert k' v' t) =~= if k =? k' then delete k t else insert k' v' (delete k t)).
 
 Definition prop_DeleteDelete (t: Tree) (k: nat) (k': nat) :=
   isBST t
-    -=> (delete k (delete k' t) =|= delete k' (delete k t)).
+    -=> (delete k (delete k' t) =~= delete k' (delete k t)).
 
 Definition prop_DeleteUnion (t: Tree) (t': Tree) (k: nat) :=
   (isBST t && isBST t')
     -=> Some(delete k (union t t')
-    =|= union (delete k t) (delete k t')).
+    =~= union (delete k t) (delete k t')).
 
 Definition prop_UnionDeleteInsert (t :Tree) (t': Tree) (k: nat) (v: nat) :=
   (isBST t && isBST t')
     -=> Some(union (delete k t) (insert k v t')
-    =|= insert k v (union t t')).
+    =~= insert k v (union t t')).
 
 Definition prop_UnionUnionIdem (t: Tree) :=
   isBST t
-    -=> union t t =|= t.
+    -=> union t t =~= t.
 
 
 
